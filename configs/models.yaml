@@ -1,0 +1,19 @@
+lite:
+  batch_slug: google/gemini-3.5-flash-lite:batch
+  sync_slug: google/gemini-3.5-flash-lite
+  role: validator_and_juror
+
+luna:
+  batch_slug: openai/gpt-5.6-luna:batch
+  sync_slug: openai/gpt-5.6-luna
+  role: augmentor_and_juror
+
+haiku:
+  batch_slug: anthropic/claude-haiku-4.5:batch
+  sync_slug: anthropic/claude-haiku-4.5
+  role: juror
+
+gemini:
+  batch_slug: google/gemini-3.7-flash:batch
+  sync_slug: google/gemini-3.7-flash
+  role: chair

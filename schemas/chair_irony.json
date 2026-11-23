@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["final_label", "probabilities", "resolved_issue", "decision_summary"],
+  "properties": {
+    "final_label": { "type": "string", "enum": ["IRONY", "NOT_IRONY"] },
+    "probabilities": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["IRONY", "NOT_IRONY"],
+      "properties": {
+        "IRONY": { "type": "number", "minimum": 0, "maximum": 1 },
+        "NOT_IRONY": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "resolved_issue": {
+      "type": "string",
+      "enum": ["juror_disagreement", "view_instability", "ambiguous_text", "other"]
+    },
+    "decision_summary": { "type": "string" }
+  }
+}

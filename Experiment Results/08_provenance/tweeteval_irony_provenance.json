@@ -1,0 +1,13 @@
+{
+  "source": "cardiffnlp/tweet_eval irony",
+  "sha256": {
+    "train": "a0c8b4d6d57f88b2120e43b724a79c99983380b8baaef609951cc71f1d2827b5",
+    "dev": "bc5d510261d31b7097516adbbb939ebcfa2d38b6c8b692870736b9305a9e8ea1",
+    "test": "e88385279c6976947b469b2100cc792bf0972c4acd6748e0999b486855857b62"
+  },
+  "counts": {
+    "train": 2862,
+    "dev": 955,
+    "test": 784
+  }
+}

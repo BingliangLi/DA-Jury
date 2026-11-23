@@ -1,0 +1,20 @@
+{
+  "prompt": "validator.txt",
+  "prompt_version": "p5",
+  "prompt_sha256": "255ff72bf32c3627906a1daf15cbec7e1f95024a51e2f7e68728d3dbf2822bec",
+  "model_alias": "gemini",
+  "model_slug": "google/gemini-3.7-flash",
+  "stage": "validate",
+  "thresholds": {
+    "validator_mean": 0.9,
+    "validator_referent": 0.7,
+    "validator_polarity": 0.7,
+    "validator_no_new_facts": 0.7
+  },
+  "selected": {
+    "validator_mean": 0.9,
+    "avg_accept": 0.9270833333333333
+  },
+  "selection_rule": "prefer avg accept in (0.40, 0.98]; among viable pick lowest avg accept (stricter); no test labels used",
+  "rubber_stamp_warning": false
+}

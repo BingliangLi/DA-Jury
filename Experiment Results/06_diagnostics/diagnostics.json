@@ -1,0 +1,24 @@
+{
+  "edos_a": {
+    "n_examples": 3999,
+    "literal_accept_rate": 0.9764941235308827,
+    "pragmatic_accept_rate": 0.8987246811702926,
+    "rescues_vs_hetero": 162,
+    "regressions_vs_hetero": 71,
+    "mean_uncertainty": 0.22423535469547506,
+    "full_chair_n": 800,
+    "full_rescues_vs_base": 104,
+    "full_regressions_vs_base": 52
+  },
+  "tweeteval_irony": {
+    "n_examples": 784,
+    "literal_accept_rate": 0.9770408163265306,
+    "pragmatic_accept_rate": 0.9323979591836735,
+    "rescues_vs_hetero": 28,
+    "regressions_vs_hetero": 17,
+    "mean_uncertainty": 0.2755386547159669,
+    "full_chair_n": 157,
+    "full_rescues_vs_base": 22,
+    "full_regressions_vs_base": 3
+  }
+}

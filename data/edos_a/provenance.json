@@ -1,0 +1,13 @@
+{
+  "source": "natural-lang-processing/sexismreddit",
+  "sha256": {
+    "train": "8afbcc45d772cd9f095a0844fe1b648cf3caedea1c6a7dc5d031066949f943dd",
+    "dev": "ecacac0df66b847af95aa84f2ad695ede2968105a42785612a1caf4a94c2f226",
+    "test": "a4392deffa415febe2faac03cbedb7090f92a68fdeabb8a290a2b03deda881d6"
+  },
+  "counts": {
+    "train": 14000,
+    "dev": 2000,
+    "test": 4000
+  }
+}

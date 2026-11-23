@@ -1,0 +1,100 @@
+{
+  "full_vs_hetero_edos_a": {
+    "mean_diff": 0.027953162375047122,
+    "ci_low": 0.017999264335922017,
+    "ci_high": 0.03790125068894368
+  },
+  "mcnemar_full_vs_hetero_edos_a": {
+    "b": 86,
+    "c": 229,
+    "p_value": 3.7899864284647944e-16
+  },
+  "full_vs_hetero_edos_a_n_aligned": 4000,
+  "full_vs_sc_edos_a": {
+    "mean_diff": 0.047405627469586424,
+    "ci_low": 0.0365221876816799,
+    "ci_high": 0.058094973512894756
+  },
+  "mcnemar_full_vs_sc_edos_a": {
+    "b": 95,
+    "c": 299,
+    "p_value": 1.1141758883464639e-25
+  },
+  "full_vs_sc_edos_a_n_aligned": 4000,
+  "full_vs_base_edos_a": {
+    "mean_diff": 0.010472803510154297,
+    "ci_low": 0.003090376141671658,
+    "ci_high": 0.01769652976617813
+  },
+  "mcnemar_full_vs_base_edos_a": {
+    "b": 52,
+    "c": 104,
+    "p_value": 3.807686266744049e-05
+  },
+  "full_vs_base_edos_a_n_aligned": 4000,
+  "base_vs_hetero_edos_a": {
+    "mean_diff": 0.017480358864892825,
+    "ci_low": 0.009166495204317903,
+    "ci_high": 0.025978993291990632
+  },
+  "mcnemar_base_vs_hetero_edos_a": {
+    "b": 71,
+    "c": 162,
+    "p_value": 2.3515037937698084e-09
+  },
+  "base_vs_hetero_edos_a_n_aligned": 4000,
+  "full_vs_hetero_tweeteval_irony": {
+    "mean_diff": 0.036413775850455445,
+    "ci_low": 0.019447227532825736,
+    "ci_high": 0.05429213112625061
+  },
+  "mcnemar_full_vs_hetero_tweeteval_irony": {
+    "b": 9,
+    "c": 39,
+    "p_value": 1.5221826110689564e-05
+  },
+  "full_vs_hetero_tweeteval_irony_n_aligned": 784,
+  "full_vs_sc_tweeteval_irony": {
+    "mean_diff": 0.05672513208636201,
+    "ci_low": 0.030694636214978584,
+    "ci_high": 0.08301985904877904
+  },
+  "mcnemar_full_vs_sc_tweeteval_irony": {
+    "b": 24,
+    "c": 57,
+    "p_value": 0.0003173169180222807
+  },
+  "full_vs_sc_tweeteval_irony_n_aligned": 784,
+  "full_vs_base_tweeteval_irony": {
+    "mean_diff": 0.024491143285385406,
+    "ci_low": 0.012450935766588303,
+    "ci_high": 0.03757411777846702
+  },
+  "mcnemar_full_vs_base_tweeteval_irony": {
+    "b": 3,
+    "c": 22,
+    "p_value": 0.00015652179718017578
+  },
+  "full_vs_base_tweeteval_irony_n_aligned": 784,
+  "base_vs_hetero_tweeteval_irony": {
+    "mean_diff": 0.011922632565070038,
+    "ci_low": -0.004038497995059619,
+    "ci_high": 0.02846624204831533
+  },
+  "mcnemar_base_vs_hetero_tweeteval_irony": {
+    "b": 17,
+    "c": 28,
+    "p_value": 0.1351564508456704
+  },
+  "base_vs_hetero_tweeteval_irony_n_aligned": 784,
+  "holm": {
+    "mcnemar_full_vs_sc_edos_a": 8.913407106771711e-25,
+    "mcnemar_full_vs_hetero_edos_a": 2.652990499925356e-15,
+    "mcnemar_base_vs_hetero_edos_a": 1.410902276261885e-08,
+    "mcnemar_full_vs_hetero_tweeteval_irony": 7.610913055344783e-05,
+    "mcnemar_full_vs_base_edos_a": 0.00015230745066976197,
+    "mcnemar_full_vs_base_tweeteval_irony": 0.00046956539154052734,
+    "mcnemar_full_vs_sc_tweeteval_irony": 0.0006346338360445614,
+    "mcnemar_base_vs_hetero_tweeteval_irony": 0.1351564508456704
+  }
+}

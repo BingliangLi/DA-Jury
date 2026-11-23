@@ -1,0 +1,19 @@
+{
+  "luna_batch": {
+    "input_per_1m": 0.1,
+    "output_per_1m": 0.6
+  },
+  "lite_batch": {
+    "input_per_1m": 0.15,
+    "output_per_1m": 1.25
+  },
+  "haiku_batch": {
+    "input_per_1m": 0.5,
+    "output_per_1m": 2.5
+  },
+  "gemini_batch": {
+    "input_per_1m": 0.1875,
+    "output_per_1m": 0.9375
+  },
+  "note": "Planning snapshot only; actual results use usage.cost from ledger."
+}

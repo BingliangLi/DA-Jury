@@ -1,0 +1,25 @@
+dataset: edos_a
+task_name: Binary Sexism Detection (EDOS Task A)
+task_definition: |
+  Determine whether a social-media post expresses sexism according to the EDOS Task A
+  definition. Sexism includes derogation, threats, animosity, or prejudiced discussion
+  directed at people because of their gender. Posts may be sexist even when they use
+  implicit stereotypes, quotation, or indirect language rather than explicit slurs.
+  Do not mark a post sexist solely because it mentions gender or discusses sexism
+  in general. Distinguish the author's own position from quoted or reported speech.
+
+labels:
+  - SEXIST
+  - NOT_SEXIST
+
+label_rubric: |
+  SEXIST: The post expresses sexism toward people because of gender. This includes
+  explicit or implicit derogation, threats, animosity, or prejudiced discussion.
+  Quoted sexism counts if the author appears to endorse it; clearly reported or
+  negated sexism may be NOT_SEXIST depending on context.
+
+  NOT_SEXIST: The post does not express sexism. Neutral discussion of gender,
+  criticism of sexism, or quoted sexism clearly attributed to others without endorsement
+  may be NOT_SEXIST.
+
+primary_metric: macro_f1

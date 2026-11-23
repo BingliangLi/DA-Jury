@@ -1,0 +1,14 @@
+{
+  "inference_mode": "concurrent_sync",
+  "reason": "OpenRouter Batch API remained in_progress with 0 completions; reported results use family-matched non-batch slugs with request caching.",
+  "self_consistency_model": "haiku",
+  "self_consistency_note": "Selected by average of available baseline files at test time. Pilot average favored Luna; Haiku was used for the reported B4 row.",
+  "prompt_version": "p3",
+  "n_test": {
+    "edos_a": 4000,
+    "tweeteval_irony": 784
+  },
+  "paired_tests": "aligned by example_id",
+  "chair_model": "google/gemini-3.7-flash",
+  "chair_top_fraction": 0.2
+}

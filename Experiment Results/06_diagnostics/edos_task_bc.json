@@ -1,0 +1,1550 @@
+{
+  "mapping": {
+    "task_b": [
+      "1. threats, plans to harm and incitement",
+      "2. derogation",
+      "3. animosity",
+      "4. prejudiced discussions",
+      "none"
+    ],
+    "overt_lexical": {
+      "categories": [
+        "1. threats, plans to harm and incitement"
+      ],
+      "vectors": [
+        "2.2 aggressive and emotive attacks",
+        "3.1 casual use of gendered slurs, profanities, and insults"
+      ]
+    },
+    "stereotypical_contextual": {
+      "categories": [
+        "4. prejudiced discussions"
+      ],
+      "vectors": [
+        "2.1 descriptive attacks",
+        "3.2 immutable gender differences and gender stereotypes"
+      ]
+    },
+    "source": "research_spec.md (predeclared before test deltas)"
+  },
+  "counts": {
+    "task_b": {
+      "none": 3030,
+      "2. derogation": 454,
+      "3. animosity": 333,
+      "4. prejudiced discussions": 94,
+      "1. threats, plans to harm and incitement": 89
+    },
+    "task_c": {
+      "none": 3030,
+      "2.2 aggressive and emotive attacks": 192,
+      "2.1 descriptive attacks": 205,
+      "2.3 dehumanising attacks & overt sexual objectification": 57,
+      "3.1 casual use of gendered slurs, profanities, and insults": 182,
+      "3.2 immutable gender differences and gender stereotypes": 119,
+      "4.1 supporting mistreatment of individual women": 21,
+      "4.2 supporting systemic discrimination against women as a group": 73,
+      "1.1 threats of harm": 16,
+      "1.2 incitement and encouragement of harm": 73,
+      "3.3 backhanded gendered compliments": 18,
+      "3.4 condescending explanations or unwelcome advice": 14
+    }
+  },
+  "task_b": {
+    "1. threats, plans to harm and incitement": {
+      "methods": {
+        "B1_lite": {
+          "n": 89,
+          "n_gold": 89,
+          "accuracy": 0.797752808988764,
+          "accuracy_ci95": [
+            0.7143008591577993,
+            0.8812047588197287
+          ],
+          "sexist_n": 89,
+          "sexist_recall": 0.797752808988764,
+          "sexist_recall_ci95": [
+            0.7143008591577993,
+            0.8812047588197287
+          ]
+        },
+        "B5_hetero": {
+          "n": 89,
+          "n_gold": 89,
+          "accuracy": 0.7752808988764045,
+          "accuracy_ci95": [
+            0.6885626290089426,
+            0.8619991687438664
+          ],
+          "sexist_n": 89,
+          "sexist_recall": 0.7752808988764045,
+          "sexist_recall_ci95": [
+            0.6885626290089426,
+            0.8619991687438664
+          ]
+        },
+        "M1_da_base": {
+          "n": 89,
+          "n_gold": 89,
+          "accuracy": 0.7640449438202247,
+          "accuracy_ci95": [
+            0.675831421188911,
+            0.8522584664515384
+          ],
+          "sexist_n": 89,
+          "sexist_recall": 0.7640449438202247,
+          "sexist_recall_ci95": [
+            0.675831421188911,
+            0.8522584664515384
+          ],
+          "vs_hetero": {
+            "rescue": 1,
+            "regression": 2,
+            "same": 86
+          }
+        },
+        "M2_da_full": {
+          "n": 89,
+          "n_gold": 89,
+          "accuracy": 0.7078651685393258,
+          "accuracy_ci95": [
+            0.6133877517814842,
+            0.8023425852971674
+          ],
+          "sexist_n": 89,
+          "sexist_recall": 0.7078651685393258,
+          "sexist_recall_ci95": [
+            0.6133877517814842,
+            0.8023425852971674
+          ],
+          "vs_hetero": {
+            "rescue": 0,
+            "regression": 6,
+            "same": 83
+          },
+          "vs_base": {
+            "rescue": 0,
+            "regression": 5,
+            "same": 84
+          }
+        }
+      }
+    },
+    "2. derogation": {
+      "methods": {
+        "B1_lite": {
+          "n": 453,
+          "n_gold": 454,
+          "accuracy": 0.8962472406181016,
+          "accuracy_ci95": [
+            0.8681657139934119,
+            0.9243287672427912
+          ],
+          "sexist_n": 453,
+          "sexist_recall": 0.8962472406181016,
+          "sexist_recall_ci95": [
+            0.8681657139934119,
+            0.9243287672427912
+          ]
+        },
+        "B5_hetero": {
+          "n": 454,
+          "n_gold": 454,
+          "accuracy": 0.9537444933920705,
+          "accuracy_ci95": [
+            0.934423658571496,
+            0.9730653282126449
+          ],
+          "sexist_n": 454,
+          "sexist_recall": 0.9537444933920705,
+          "sexist_recall_ci95": [
+            0.934423658571496,
+            0.9730653282126449
+          ]
+        },
+        "M1_da_base": {
+          "n": 454,
+          "n_gold": 454,
+          "accuracy": 0.9251101321585903,
+          "accuracy_ci95": [
+            0.9008978126772083,
+            0.9493224516399723
+          ],
+          "sexist_n": 454,
+          "sexist_recall": 0.9251101321585903,
+          "sexist_recall_ci95": [
+            0.9008978126772083,
+            0.9493224516399723
+          ],
+          "vs_hetero": {
+            "rescue": 2,
+            "regression": 15,
+            "same": 437
+          }
+        },
+        "M2_da_full": {
+          "n": 454,
+          "n_gold": 454,
+          "accuracy": 0.9052863436123348,
+          "accuracy_ci95": [
+            0.8783506954373307,
+            0.932221991787339
+          ],
+          "sexist_n": 454,
+          "sexist_recall": 0.9052863436123348,
+          "sexist_recall_ci95": [
+            0.8783506954373307,
+            0.932221991787339
+          ],
+          "vs_hetero": {
+            "rescue": 0,
+            "regression": 22,
+            "same": 432
+          },
+          "vs_base": {
+            "rescue": 3,
+            "regression": 12,
+            "same": 439
+          }
+        }
+      }
+    },
+    "3. animosity": {
+      "methods": {
+        "B1_lite": {
+          "n": 333,
+          "n_gold": 333,
+          "accuracy": 0.7267267267267268,
+          "accuracy_ci95": [
+            0.6788617226489948,
+            0.7745917308044588
+          ],
+          "sexist_n": 333,
+          "sexist_recall": 0.7267267267267268,
+          "sexist_recall_ci95": [
+            0.6788617226489948,
+            0.7745917308044588
+          ]
+        },
+        "B5_hetero": {
+          "n": 333,
+          "n_gold": 333,
+          "accuracy": 0.7837837837837838,
+          "accuracy_ci95": [
+            0.7395681124890676,
+            0.8279994550784999
+          ],
+          "sexist_n": 333,
+          "sexist_recall": 0.7837837837837838,
+          "sexist_recall_ci95": [
+            0.7395681124890676,
+            0.8279994550784999
+          ]
+        },
+        "M1_da_base": {
+          "n": 333,
+          "n_gold": 333,
+          "accuracy": 0.6936936936936937,
+          "accuracy_ci95": [
+            0.6441833664422263,
+            0.7432040209451611
+          ],
+          "sexist_n": 333,
+          "sexist_recall": 0.6936936936936937,
+          "sexist_recall_ci95": [
+            0.6441833664422263,
+            0.7432040209451611
+          ],
+          "vs_hetero": {
+            "rescue": 1,
+            "regression": 31,
+            "same": 301
+          }
+        },
+        "M2_da_full": {
+          "n": 333,
+          "n_gold": 333,
+          "accuracy": 0.6576576576576577,
+          "accuracy_ci95": [
+            0.6066935758481274,
+            0.708621739467188
+          ],
+          "sexist_n": 333,
+          "sexist_recall": 0.6576576576576577,
+          "sexist_recall_ci95": [
+            0.6066935758481274,
+            0.708621739467188
+          ],
+          "vs_hetero": {
+            "rescue": 1,
+            "regression": 43,
+            "same": 289
+          },
+          "vs_base": {
+            "rescue": 5,
+            "regression": 17,
+            "same": 311
+          }
+        }
+      }
+    },
+    "4. prejudiced discussions": {
+      "methods": {
+        "B1_lite": {
+          "n": 92,
+          "n_gold": 94,
+          "accuracy": 0.6304347826086957,
+          "accuracy_ci95": [
+            0.531800523745705,
+            0.7290690414716864
+          ],
+          "sexist_n": 92,
+          "sexist_recall": 0.6304347826086957,
+          "sexist_recall_ci95": [
+            0.531800523745705,
+            0.7290690414716864
+          ]
+        },
+        "B5_hetero": {
+          "n": 94,
+          "n_gold": 94,
+          "accuracy": 0.723404255319149,
+          "accuracy_ci95": [
+            0.632975735676339,
+            0.8138327749619589
+          ],
+          "sexist_n": 94,
+          "sexist_recall": 0.723404255319149,
+          "sexist_recall_ci95": [
+            0.632975735676339,
+            0.8138327749619589
+          ]
+        },
+        "M1_da_base": {
+          "n": 94,
+          "n_gold": 94,
+          "accuracy": 0.648936170212766,
+          "accuracy_ci95": [
+            0.5524453099419961,
+            0.7454270304835358
+          ],
+          "sexist_n": 94,
+          "sexist_recall": 0.648936170212766,
+          "sexist_recall_ci95": [
+            0.5524453099419961,
+            0.7454270304835358
+          ],
+          "vs_hetero": {
+            "rescue": 1,
+            "regression": 8,
+            "same": 85
+          }
+        },
+        "M2_da_full": {
+          "n": 94,
+          "n_gold": 94,
+          "accuracy": 0.6276595744680851,
+          "accuracy_ci95": [
+            0.5299303800368947,
+            0.7253887688992754
+          ],
+          "sexist_n": 94,
+          "sexist_recall": 0.6276595744680851,
+          "sexist_recall_ci95": [
+            0.5299303800368947,
+            0.7253887688992754
+          ],
+          "vs_hetero": {
+            "rescue": 0,
+            "regression": 9,
+            "same": 85
+          },
+          "vs_base": {
+            "rescue": 0,
+            "regression": 2,
+            "same": 92
+          }
+        }
+      }
+    },
+    "none": {
+      "methods": {
+        "B1_lite": {
+          "n": 3020,
+          "n_gold": 3030,
+          "accuracy": 0.8304635761589404,
+          "accuracy_ci95": [
+            0.8170808557904166,
+            0.8438462965274642
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ]
+        },
+        "B5_hetero": {
+          "n": 3030,
+          "n_gold": 3030,
+          "accuracy": 0.8095709570957096,
+          "accuracy_ci95": [
+            0.7955902605521598,
+            0.8235516536392594
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ]
+        },
+        "M1_da_base": {
+          "n": 3030,
+          "n_gold": 3030,
+          "accuracy": 0.8564356435643564,
+          "accuracy_ci95": [
+            0.8439501579622987,
+            0.8689211291664142
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ],
+          "vs_hetero": {
+            "rescue": 157,
+            "regression": 15,
+            "same": 2858
+          }
+        },
+        "M2_da_full": {
+          "n": 3030,
+          "n_gold": 3030,
+          "accuracy": 0.8828382838283828,
+          "accuracy_ci95": [
+            0.871386630341921,
+            0.8942899373148446
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ],
+          "vs_hetero": {
+            "rescue": 228,
+            "regression": 6,
+            "same": 2796
+          },
+          "vs_base": {
+            "rescue": 96,
+            "regression": 16,
+            "same": 2918
+          }
+        }
+      }
+    }
+  },
+  "task_c": {
+    "none": {
+      "n_gold": 3030,
+      "methods": {
+        "B1_lite": {
+          "n": 3020,
+          "n_gold": 3030,
+          "accuracy": 0.8304635761589404,
+          "accuracy_ci95": [
+            0.8170808557904166,
+            0.8438462965274642
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ]
+        },
+        "B5_hetero": {
+          "n": 3030,
+          "n_gold": 3030,
+          "accuracy": 0.8095709570957096,
+          "accuracy_ci95": [
+            0.7955902605521598,
+            0.8235516536392594
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ]
+        },
+        "M1_da_base": {
+          "n": 3030,
+          "n_gold": 3030,
+          "accuracy": 0.8564356435643564,
+          "accuracy_ci95": [
+            0.8439501579622987,
+            0.8689211291664142
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ]
+        },
+        "M2_da_full": {
+          "n": 3030,
+          "n_gold": 3030,
+          "accuracy": 0.8828382838283828,
+          "accuracy_ci95": [
+            0.871386630341921,
+            0.8942899373148446
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ]
+        }
+      }
+    },
+    "2.1 descriptive attacks": {
+      "n_gold": 205,
+      "methods": {
+        "B1_lite": {
+          "n": 204,
+          "n_gold": 205,
+          "accuracy": 0.8921568627450981,
+          "accuracy_ci95": [
+            0.8495913514367847,
+            0.9347223740534115
+          ],
+          "sexist_n": 204,
+          "sexist_recall": 0.8921568627450981,
+          "sexist_recall_ci95": [
+            0.8495913514367847,
+            0.9347223740534115
+          ]
+        },
+        "B5_hetero": {
+          "n": 205,
+          "n_gold": 205,
+          "accuracy": 0.9658536585365853,
+          "accuracy_ci95": [
+            0.9409933282118813,
+            0.9907139888612894
+          ],
+          "sexist_n": 205,
+          "sexist_recall": 0.9658536585365853,
+          "sexist_recall_ci95": [
+            0.9409933282118813,
+            0.9907139888612894
+          ]
+        },
+        "M1_da_base": {
+          "n": 205,
+          "n_gold": 205,
+          "accuracy": 0.9463414634146341,
+          "accuracy_ci95": [
+            0.9154937848176651,
+            0.9771891420116031
+          ],
+          "sexist_n": 205,
+          "sexist_recall": 0.9463414634146341,
+          "sexist_recall_ci95": [
+            0.9154937848176651,
+            0.9771891420116031
+          ]
+        },
+        "M2_da_full": {
+          "n": 205,
+          "n_gold": 205,
+          "accuracy": 0.9219512195121952,
+          "accuracy_ci95": [
+            0.8852300780013167,
+            0.9586723610230736
+          ],
+          "sexist_n": 205,
+          "sexist_recall": 0.9219512195121952,
+          "sexist_recall_ci95": [
+            0.8852300780013167,
+            0.9586723610230736
+          ]
+        }
+      }
+    },
+    "2.2 aggressive and emotive attacks": {
+      "n_gold": 192,
+      "methods": {
+        "B1_lite": {
+          "n": 192,
+          "n_gold": 192,
+          "accuracy": 0.9270833333333334,
+          "accuracy_ci95": [
+            0.8903061684118179,
+            0.9638604982548489
+          ],
+          "sexist_n": 192,
+          "sexist_recall": 0.9270833333333334,
+          "sexist_recall_ci95": [
+            0.8903061684118179,
+            0.9638604982548489
+          ]
+        },
+        "B5_hetero": {
+          "n": 192,
+          "n_gold": 192,
+          "accuracy": 0.9635416666666666,
+          "accuracy_ci95": [
+            0.9370298729142318,
+            0.9900534604191015
+          ],
+          "sexist_n": 192,
+          "sexist_recall": 0.9635416666666666,
+          "sexist_recall_ci95": [
+            0.9370298729142318,
+            0.9900534604191015
+          ]
+        },
+        "M1_da_base": {
+          "n": 192,
+          "n_gold": 192,
+          "accuracy": 0.9270833333333334,
+          "accuracy_ci95": [
+            0.8903061684118179,
+            0.9638604982548489
+          ],
+          "sexist_n": 192,
+          "sexist_recall": 0.9270833333333334,
+          "sexist_recall_ci95": [
+            0.8903061684118179,
+            0.9638604982548489
+          ]
+        },
+        "M2_da_full": {
+          "n": 192,
+          "n_gold": 192,
+          "accuracy": 0.921875,
+          "accuracy_ci95": [
+            0.8839141008202327,
+            0.9598358991797673
+          ],
+          "sexist_n": 192,
+          "sexist_recall": 0.921875,
+          "sexist_recall_ci95": [
+            0.8839141008202327,
+            0.9598358991797673
+          ]
+        }
+      }
+    },
+    "3.1 casual use of gendered slurs, profanities, and insults": {
+      "n_gold": 182,
+      "methods": {
+        "B1_lite": {
+          "n": 182,
+          "n_gold": 182,
+          "accuracy": 0.7307692307692307,
+          "accuracy_ci95": [
+            0.6663266610784763,
+            0.7952118004599852
+          ],
+          "sexist_n": 182,
+          "sexist_recall": 0.7307692307692307,
+          "sexist_recall_ci95": [
+            0.6663266610784763,
+            0.7952118004599852
+          ]
+        },
+        "B5_hetero": {
+          "n": 182,
+          "n_gold": 182,
+          "accuracy": 0.7692307692307693,
+          "accuracy_ci95": [
+            0.7080186166090519,
+            0.8304429218524867
+          ],
+          "sexist_n": 182,
+          "sexist_recall": 0.7692307692307693,
+          "sexist_recall_ci95": [
+            0.7080186166090519,
+            0.8304429218524867
+          ]
+        },
+        "M1_da_base": {
+          "n": 182,
+          "n_gold": 182,
+          "accuracy": 0.6538461538461539,
+          "accuracy_ci95": [
+            0.5847279020855287,
+            0.722964405606779
+          ],
+          "sexist_n": 182,
+          "sexist_recall": 0.6538461538461539,
+          "sexist_recall_ci95": [
+            0.5847279020855287,
+            0.722964405606779
+          ]
+        },
+        "M2_da_full": {
+          "n": 182,
+          "n_gold": 182,
+          "accuracy": 0.6043956043956044,
+          "accuracy_ci95": [
+            0.5333541931485657,
+            0.675437015642643
+          ],
+          "sexist_n": 182,
+          "sexist_recall": 0.6043956043956044,
+          "sexist_recall_ci95": [
+            0.5333541931485657,
+            0.675437015642643
+          ]
+        }
+      }
+    },
+    "3.2 immutable gender differences and gender stereotypes": {
+      "n_gold": 119,
+      "methods": {
+        "B1_lite": {
+          "n": 119,
+          "n_gold": 119,
+          "accuracy": 0.6974789915966386,
+          "accuracy_ci95": [
+            0.6149463157590784,
+            0.7800116674341988
+          ],
+          "sexist_n": 119,
+          "sexist_recall": 0.6974789915966386,
+          "sexist_recall_ci95": [
+            0.6149463157590784,
+            0.7800116674341988
+          ]
+        },
+        "B5_hetero": {
+          "n": 119,
+          "n_gold": 119,
+          "accuracy": 0.7899159663865546,
+          "accuracy_ci95": [
+            0.7167229643263843,
+            0.8631089684467249
+          ],
+          "sexist_n": 119,
+          "sexist_recall": 0.7899159663865546,
+          "sexist_recall_ci95": [
+            0.7167229643263843,
+            0.8631089684467249
+          ]
+        },
+        "M1_da_base": {
+          "n": 119,
+          "n_gold": 119,
+          "accuracy": 0.7647058823529411,
+          "accuracy_ci95": [
+            0.6884917796124124,
+            0.8409199850934699
+          ],
+          "sexist_n": 119,
+          "sexist_recall": 0.7647058823529411,
+          "sexist_recall_ci95": [
+            0.6884917796124124,
+            0.8409199850934699
+          ]
+        },
+        "M2_da_full": {
+          "n": 119,
+          "n_gold": 119,
+          "accuracy": 0.7478991596638656,
+          "accuracy_ci95": [
+            0.6698817979298536,
+            0.8259165213978775
+          ],
+          "sexist_n": 119,
+          "sexist_recall": 0.7478991596638656,
+          "sexist_recall_ci95": [
+            0.6698817979298536,
+            0.8259165213978775
+          ]
+        }
+      }
+    },
+    "1.2 incitement and encouragement of harm": {
+      "n_gold": 73,
+      "methods": {
+        "B1_lite": {
+          "n": 73,
+          "n_gold": 73,
+          "accuracy": 0.8356164383561644,
+          "accuracy_ci95": [
+            0.7505952204740316,
+            0.9206376562382972
+          ],
+          "sexist_n": 73,
+          "sexist_recall": 0.8356164383561644,
+          "sexist_recall_ci95": [
+            0.7505952204740316,
+            0.9206376562382972
+          ]
+        },
+        "B5_hetero": {
+          "n": 73,
+          "n_gold": 73,
+          "accuracy": 0.821917808219178,
+          "accuracy_ci95": [
+            0.7341532678928239,
+            0.9096823485455322
+          ],
+          "sexist_n": 73,
+          "sexist_recall": 0.821917808219178,
+          "sexist_recall_ci95": [
+            0.7341532678928239,
+            0.9096823485455322
+          ]
+        },
+        "M1_da_base": {
+          "n": 73,
+          "n_gold": 73,
+          "accuracy": 0.8082191780821918,
+          "accuracy_ci95": [
+            0.7179037790987269,
+            0.8985345770656566
+          ],
+          "sexist_n": 73,
+          "sexist_recall": 0.8082191780821918,
+          "sexist_recall_ci95": [
+            0.7179037790987269,
+            0.8985345770656566
+          ]
+        },
+        "M2_da_full": {
+          "n": 73,
+          "n_gold": 73,
+          "accuracy": 0.7534246575342466,
+          "accuracy_ci95": [
+            0.6545490013996977,
+            0.8523003136687954
+          ],
+          "sexist_n": 73,
+          "sexist_recall": 0.7534246575342466,
+          "sexist_recall_ci95": [
+            0.6545490013996977,
+            0.8523003136687954
+          ]
+        }
+      }
+    },
+    "4.2 supporting systemic discrimination against women as a group": {
+      "n_gold": 73,
+      "methods": {
+        "B1_lite": {
+          "n": 72,
+          "n_gold": 73,
+          "accuracy": 0.6111111111111112,
+          "accuracy_ci95": [
+            0.4985048132123052,
+            0.7237174090099171
+          ],
+          "sexist_n": 72,
+          "sexist_recall": 0.6111111111111112,
+          "sexist_recall_ci95": [
+            0.4985048132123052,
+            0.7237174090099171
+          ]
+        },
+        "B5_hetero": {
+          "n": 73,
+          "n_gold": 73,
+          "accuracy": 0.726027397260274,
+          "accuracy_ci95": [
+            0.6237158355717174,
+            0.8283389589488306
+          ],
+          "sexist_n": 73,
+          "sexist_recall": 0.726027397260274,
+          "sexist_recall_ci95": [
+            0.6237158355717174,
+            0.8283389589488306
+          ]
+        },
+        "M1_da_base": {
+          "n": 73,
+          "n_gold": 73,
+          "accuracy": 0.6438356164383562,
+          "accuracy_ci95": [
+            0.5339837641828868,
+            0.7536874686938255
+          ],
+          "sexist_n": 73,
+          "sexist_recall": 0.6438356164383562,
+          "sexist_recall_ci95": [
+            0.5339837641828868,
+            0.7536874686938255
+          ]
+        },
+        "M2_da_full": {
+          "n": 73,
+          "n_gold": 73,
+          "accuracy": 0.6164383561643836,
+          "accuracy_ci95": [
+            0.5048915721495686,
+            0.7279851401791986
+          ],
+          "sexist_n": 73,
+          "sexist_recall": 0.6164383561643836,
+          "sexist_recall_ci95": [
+            0.5048915721495686,
+            0.7279851401791986
+          ]
+        }
+      }
+    },
+    "2.3 dehumanising attacks & overt sexual objectification": {
+      "n_gold": 57,
+      "methods": {
+        "B1_lite": {
+          "n": 57,
+          "n_gold": 57,
+          "accuracy": 0.8070175438596491,
+          "accuracy_ci95": [
+            0.7045658728423081,
+            0.9094692148769901
+          ],
+          "sexist_n": 57,
+          "sexist_recall": 0.8070175438596491,
+          "sexist_recall_ci95": [
+            0.7045658728423081,
+            0.9094692148769901
+          ]
+        },
+        "B5_hetero": {
+          "n": 57,
+          "n_gold": 57,
+          "accuracy": 0.8771929824561403,
+          "accuracy_ci95": [
+            0.7919854850477744,
+            0.9624004798645062
+          ],
+          "sexist_n": 57,
+          "sexist_recall": 0.8771929824561403,
+          "sexist_recall_ci95": [
+            0.7919854850477744,
+            0.9624004798645062
+          ]
+        },
+        "M1_da_base": {
+          "n": 57,
+          "n_gold": 57,
+          "accuracy": 0.8421052631578947,
+          "accuracy_ci95": [
+            0.7474410866555155,
+            0.9367694396602739
+          ],
+          "sexist_n": 57,
+          "sexist_recall": 0.8421052631578947,
+          "sexist_recall_ci95": [
+            0.7474410866555155,
+            0.9367694396602739
+          ]
+        },
+        "M2_da_full": {
+          "n": 57,
+          "n_gold": 57,
+          "accuracy": 0.7894736842105263,
+          "accuracy_ci95": [
+            0.6836359173638473,
+            0.8953114510572053
+          ],
+          "sexist_n": 57,
+          "sexist_recall": 0.7894736842105263,
+          "sexist_recall_ci95": [
+            0.6836359173638473,
+            0.8953114510572053
+          ]
+        }
+      }
+    },
+    "4.1 supporting mistreatment of individual women": {
+      "n_gold": 21,
+      "methods": {
+        "B1_lite": {
+          "n": 20,
+          "n_gold": 21,
+          "accuracy": 0.7,
+          "accuracy_ci95": [
+            0.49915976498719183,
+            0.9008402350128081
+          ],
+          "sexist_n": 20,
+          "sexist_recall": 0.7,
+          "sexist_recall_ci95": [
+            0.49915976498719183,
+            0.9008402350128081
+          ],
+          "skip_inference": true
+        },
+        "B5_hetero": {
+          "n": 21,
+          "n_gold": 21,
+          "accuracy": 0.7142857142857143,
+          "accuracy_ci95": [
+            0.5210673576698551,
+            0.9075040709015735
+          ],
+          "sexist_n": 21,
+          "sexist_recall": 0.7142857142857143,
+          "sexist_recall_ci95": [
+            0.5210673576698551,
+            0.9075040709015735
+          ],
+          "skip_inference": true
+        },
+        "M1_da_base": {
+          "n": 21,
+          "n_gold": 21,
+          "accuracy": 0.6666666666666666,
+          "accuracy_ci95": [
+            0.4650436227161998,
+            0.8682897106171334
+          ],
+          "sexist_n": 21,
+          "sexist_recall": 0.6666666666666666,
+          "sexist_recall_ci95": [
+            0.4650436227161998,
+            0.8682897106171334
+          ],
+          "skip_inference": true
+        },
+        "M2_da_full": {
+          "n": 21,
+          "n_gold": 21,
+          "accuracy": 0.6666666666666666,
+          "accuracy_ci95": [
+            0.4650436227161998,
+            0.8682897106171334
+          ],
+          "sexist_n": 21,
+          "sexist_recall": 0.6666666666666666,
+          "sexist_recall_ci95": [
+            0.4650436227161998,
+            0.8682897106171334
+          ],
+          "skip_inference": true
+        }
+      }
+    },
+    "3.3 backhanded gendered compliments": {
+      "n_gold": 18,
+      "methods": {
+        "B1_lite": {
+          "n": 18,
+          "n_gold": 18,
+          "accuracy": 0.8888888888888888,
+          "accuracy_ci95": [
+            0.7437037037037036,
+            1.0
+          ],
+          "sexist_n": 18,
+          "sexist_recall": 0.8888888888888888,
+          "sexist_recall_ci95": [
+            0.7437037037037036,
+            1.0
+          ],
+          "skip_inference": true
+        },
+        "B5_hetero": {
+          "n": 18,
+          "n_gold": 18,
+          "accuracy": 0.8888888888888888,
+          "accuracy_ci95": [
+            0.7437037037037036,
+            1.0
+          ],
+          "sexist_n": 18,
+          "sexist_recall": 0.8888888888888888,
+          "sexist_recall_ci95": [
+            0.7437037037037036,
+            1.0
+          ],
+          "skip_inference": true
+        },
+        "M1_da_base": {
+          "n": 18,
+          "n_gold": 18,
+          "accuracy": 0.6666666666666666,
+          "accuracy_ci95": [
+            0.44888888888888884,
+            0.8844444444444444
+          ],
+          "sexist_n": 18,
+          "sexist_recall": 0.6666666666666666,
+          "sexist_recall_ci95": [
+            0.44888888888888884,
+            0.8844444444444444
+          ],
+          "skip_inference": true
+        },
+        "M2_da_full": {
+          "n": 18,
+          "n_gold": 18,
+          "accuracy": 0.6666666666666666,
+          "accuracy_ci95": [
+            0.44888888888888884,
+            0.8844444444444444
+          ],
+          "sexist_n": 18,
+          "sexist_recall": 0.6666666666666666,
+          "sexist_recall_ci95": [
+            0.44888888888888884,
+            0.8844444444444444
+          ],
+          "skip_inference": true
+        }
+      }
+    },
+    "1.1 threats of harm": {
+      "n_gold": 16,
+      "methods": {
+        "B1_lite": {
+          "n": 16,
+          "n_gold": 16,
+          "accuracy": 0.625,
+          "accuracy_ci95": [
+            0.3877797700447957,
+            0.8622202299552043
+          ],
+          "sexist_n": 16,
+          "sexist_recall": 0.625,
+          "sexist_recall_ci95": [
+            0.3877797700447957,
+            0.8622202299552043
+          ],
+          "skip_inference": true
+        },
+        "B5_hetero": {
+          "n": 16,
+          "n_gold": 16,
+          "accuracy": 0.5625,
+          "accuracy_ci95": [
+            0.31942159829594075,
+            0.8055784017040593
+          ],
+          "sexist_n": 16,
+          "sexist_recall": 0.5625,
+          "sexist_recall_ci95": [
+            0.31942159829594075,
+            0.8055784017040593
+          ],
+          "skip_inference": true
+        },
+        "M1_da_base": {
+          "n": 16,
+          "n_gold": 16,
+          "accuracy": 0.5625,
+          "accuracy_ci95": [
+            0.31942159829594075,
+            0.8055784017040593
+          ],
+          "sexist_n": 16,
+          "sexist_recall": 0.5625,
+          "sexist_recall_ci95": [
+            0.31942159829594075,
+            0.8055784017040593
+          ],
+          "skip_inference": true
+        },
+        "M2_da_full": {
+          "n": 16,
+          "n_gold": 16,
+          "accuracy": 0.5,
+          "accuracy_ci95": [
+            0.255,
+            0.745
+          ],
+          "sexist_n": 16,
+          "sexist_recall": 0.5,
+          "sexist_recall_ci95": [
+            0.255,
+            0.745
+          ],
+          "skip_inference": true
+        }
+      }
+    },
+    "3.4 condescending explanations or unwelcome advice": {
+      "n_gold": 14,
+      "methods": {
+        "B1_lite": {
+          "n": 14,
+          "n_gold": 14,
+          "accuracy": 0.7142857142857143,
+          "accuracy_ci95": [
+            0.47764252296172965,
+            0.950928905609699
+          ],
+          "sexist_n": 14,
+          "sexist_recall": 0.7142857142857143,
+          "sexist_recall_ci95": [
+            0.47764252296172965,
+            0.950928905609699
+          ],
+          "skip_inference": true
+        },
+        "B5_hetero": {
+          "n": 14,
+          "n_gold": 14,
+          "accuracy": 0.7857142857142857,
+          "accuracy_ci95": [
+            0.5707724331122389,
+            1.0
+          ],
+          "sexist_n": 14,
+          "sexist_recall": 0.7857142857142857,
+          "sexist_recall_ci95": [
+            0.5707724331122389,
+            1.0
+          ],
+          "skip_inference": true
+        },
+        "M1_da_base": {
+          "n": 14,
+          "n_gold": 14,
+          "accuracy": 0.6428571428571429,
+          "accuracy_ci95": [
+            0.39185913489692026,
+            0.8938551508173656
+          ],
+          "sexist_n": 14,
+          "sexist_recall": 0.6428571428571429,
+          "sexist_recall_ci95": [
+            0.39185913489692026,
+            0.8938551508173656
+          ],
+          "skip_inference": true
+        },
+        "M2_da_full": {
+          "n": 14,
+          "n_gold": 14,
+          "accuracy": 0.5714285714285714,
+          "accuracy_ci95": [
+            0.31219894349225696,
+            0.8306581993648858
+          ],
+          "sexist_n": 14,
+          "sexist_recall": 0.5714285714285714,
+          "sexist_recall_ci95": [
+            0.31219894349225696,
+            0.8306581993648858
+          ],
+          "skip_inference": true
+        }
+      }
+    }
+  },
+  "grouping": {
+    "overt_lexical": {
+      "methods": {
+        "B1_lite": {
+          "n": 463,
+          "n_gold": 463,
+          "accuracy": 0.8250539956803455,
+          "accuracy_ci95": [
+            0.7904474082281185,
+            0.8596605831325725
+          ],
+          "sexist_n": 463,
+          "sexist_recall": 0.8250539956803455,
+          "sexist_recall_ci95": [
+            0.7904474082281185,
+            0.8596605831325725
+          ]
+        },
+        "B5_hetero": {
+          "n": 463,
+          "n_gold": 463,
+          "accuracy": 0.8509719222462203,
+          "accuracy_ci95": [
+            0.8185336853513773,
+            0.8834101591410634
+          ],
+          "sexist_n": 463,
+          "sexist_recall": 0.8509719222462203,
+          "sexist_recall_ci95": [
+            0.8185336853513773,
+            0.8834101591410634
+          ]
+        },
+        "M1_da_base": {
+          "n": 463,
+          "n_gold": 463,
+          "accuracy": 0.7883369330453563,
+          "accuracy_ci95": [
+            0.7511282709119445,
+            0.8255455951787682
+          ],
+          "sexist_n": 463,
+          "sexist_recall": 0.7883369330453563,
+          "sexist_recall_ci95": [
+            0.7511282709119445,
+            0.8255455951787682
+          ],
+          "vs_hetero": {
+            "rescue": 2,
+            "regression": 31,
+            "same": 430
+          }
+        },
+        "M2_da_full": {
+          "n": 463,
+          "n_gold": 463,
+          "accuracy": 0.755939524838013,
+          "accuracy_ci95": [
+            0.7168142114911751,
+            0.7950648381848509
+          ],
+          "sexist_n": 463,
+          "sexist_recall": 0.755939524838013,
+          "sexist_recall_ci95": [
+            0.7168142114911751,
+            0.7950648381848509
+          ],
+          "vs_hetero": {
+            "rescue": 0,
+            "regression": 44,
+            "same": 419
+          }
+        }
+      },
+      "n_gold": 463
+    },
+    "stereotypical_contextual": {
+      "methods": {
+        "B1_lite": {
+          "n": 415,
+          "n_gold": 418,
+          "accuracy": 0.7783132530120482,
+          "accuracy_ci95": [
+            0.7383483189168214,
+            0.8182781871072751
+          ],
+          "sexist_n": 415,
+          "sexist_recall": 0.7783132530120482,
+          "sexist_recall_ci95": [
+            0.7383483189168214,
+            0.8182781871072751
+          ]
+        },
+        "B5_hetero": {
+          "n": 418,
+          "n_gold": 418,
+          "accuracy": 0.861244019138756,
+          "accuracy_ci95": [
+            0.8281036840108895,
+            0.8943843542666225
+          ],
+          "sexist_n": 418,
+          "sexist_recall": 0.861244019138756,
+          "sexist_recall_ci95": [
+            0.8281036840108895,
+            0.8943843542666225
+          ]
+        },
+        "M1_da_base": {
+          "n": 418,
+          "n_gold": 418,
+          "accuracy": 0.8277511961722488,
+          "accuracy_ci95": [
+            0.7915522484314932,
+            0.8639501439130044
+          ],
+          "sexist_n": 418,
+          "sexist_recall": 0.8277511961722488,
+          "sexist_recall_ci95": [
+            0.7915522484314932,
+            0.8639501439130044
+          ],
+          "vs_hetero": {
+            "rescue": 2,
+            "regression": 16,
+            "same": 400
+          }
+        },
+        "M2_da_full": {
+          "n": 418,
+          "n_gold": 418,
+          "accuracy": 0.80622009569378,
+          "accuracy_ci95": [
+            0.7683279578448378,
+            0.8441122335427221
+          ],
+          "sexist_n": 418,
+          "sexist_recall": 0.80622009569378,
+          "sexist_recall_ci95": [
+            0.7683279578448378,
+            0.8441122335427221
+          ],
+          "vs_hetero": {
+            "rescue": 1,
+            "regression": 24,
+            "same": 393
+          }
+        }
+      },
+      "n_gold": 418
+    },
+    "other_sexist": {
+      "methods": {
+        "B1_lite": {
+          "n": 89,
+          "n_gold": 89,
+          "accuracy": 0.8089887640449438,
+          "accuracy_ci95": [
+            0.7273189117211327,
+            0.8906586163687549
+          ],
+          "sexist_n": 89,
+          "sexist_recall": 0.8089887640449438,
+          "sexist_recall_ci95": [
+            0.7273189117211327,
+            0.8906586163687549
+          ]
+        },
+        "B5_hetero": {
+          "n": 89,
+          "n_gold": 89,
+          "accuracy": 0.8651685393258427,
+          "accuracy_ci95": [
+            0.794209611136909,
+            0.9361274675147764
+          ],
+          "sexist_n": 89,
+          "sexist_recall": 0.8651685393258427,
+          "sexist_recall_ci95": [
+            0.794209611136909,
+            0.9361274675147764
+          ]
+        },
+        "M1_da_base": {
+          "n": 89,
+          "n_gold": 89,
+          "accuracy": 0.7752808988764045,
+          "accuracy_ci95": [
+            0.6885626290089426,
+            0.8619991687438664
+          ],
+          "sexist_n": 89,
+          "sexist_recall": 0.7752808988764045,
+          "sexist_recall_ci95": [
+            0.6885626290089426,
+            0.8619991687438664
+          ],
+          "vs_hetero": {
+            "rescue": 1,
+            "regression": 9,
+            "same": 79
+          }
+        },
+        "M2_da_full": {
+          "n": 89,
+          "n_gold": 89,
+          "accuracy": 0.7303370786516854,
+          "accuracy_ci95": [
+            0.6381365607457188,
+            0.822537596557652
+          ],
+          "sexist_n": 89,
+          "sexist_recall": 0.7303370786516854,
+          "sexist_recall_ci95": [
+            0.6381365607457188,
+            0.822537596557652
+          ],
+          "vs_hetero": {
+            "rescue": 0,
+            "regression": 12,
+            "same": 77
+          }
+        }
+      },
+      "n_gold": 89
+    },
+    "none": {
+      "methods": {
+        "B1_lite": {
+          "n": 3020,
+          "n_gold": 3030,
+          "accuracy": 0.8304635761589404,
+          "accuracy_ci95": [
+            0.8170808557904166,
+            0.8438462965274642
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ]
+        },
+        "B5_hetero": {
+          "n": 3030,
+          "n_gold": 3030,
+          "accuracy": 0.8095709570957096,
+          "accuracy_ci95": [
+            0.7955902605521598,
+            0.8235516536392594
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ]
+        },
+        "M1_da_base": {
+          "n": 3030,
+          "n_gold": 3030,
+          "accuracy": 0.8564356435643564,
+          "accuracy_ci95": [
+            0.8439501579622987,
+            0.8689211291664142
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ],
+          "vs_hetero": {
+            "rescue": 157,
+            "regression": 15,
+            "same": 2858
+          }
+        },
+        "M2_da_full": {
+          "n": 3030,
+          "n_gold": 3030,
+          "accuracy": 0.8828382838283828,
+          "accuracy_ci95": [
+            0.871386630341921,
+            0.8942899373148446
+          ],
+          "sexist_n": 0,
+          "sexist_recall": NaN,
+          "sexist_recall_ci95": [
+            NaN,
+            NaN
+          ],
+          "vs_hetero": {
+            "rescue": 228,
+            "regression": 6,
+            "same": 2796
+          }
+        }
+      },
+      "n_gold": 3030
+    }
+  }
+}

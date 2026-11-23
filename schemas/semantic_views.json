@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["literal_normalization", "pragmatic_gloss"],
+  "properties": {
+    "literal_normalization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "changes"],
+      "properties": {
+        "text": { "type": "string" },
+        "changes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "pragmatic_gloss": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "assumptions"],
+      "properties": {
+        "text": { "type": "string" },
+        "assumptions": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["literal_normalization", "pragmatic_gloss"],
+  "properties": {
+    "literal_normalization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scores", "problem"],
+      "properties": {
+        "scores": { "$ref": "#/$defs/score_block" },
+        "problem": { "type": "string" }
+      }
+    },
+    "pragmatic_gloss": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scores", "problem"],
+      "properties": {
+        "scores": { "$ref": "#/$defs/score_block" },
+        "problem": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "score_block": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "original_meaning_supported",
+        "referent_or_target_preserved",
+        "polarity_and_negation_preserved",
+        "no_new_factual_information",
+        "uncertainty_preserved"
+      ],
+      "properties": {
+        "original_meaning_supported": { "type": "number", "minimum": 0, "maximum": 1 },
+        "referent_or_target_preserved": { "type": "number", "minimum": 0, "maximum": 1 },
+        "polarity_and_negation_preserved": { "type": "number", "minimum": 0, "maximum": 1 },
+        "no_new_factual_information": { "type": "number", "minimum": 0, "maximum": 1 },
+        "uncertainty_preserved": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+dataset: tweeteval_irony
+task_name: Irony Detection (TweetEval Irony)
+task_definition: |
+  Determine whether a tweet is ironic. Irony occurs when the literal surface meaning
+  differs from the intended meaning, often through sarcasm, understatement, or
+  saying the opposite of what is meant. Not all sarcasm is irony, but sarcastic tweets
+  often count as ironic when the positive/negative surface wording contradicts the
+  implied attitude. Do not mark a tweet ironic merely because it is humorous or
+  ambiguous without a clear ironic intent.
+
+labels:
+  - NOT_IRONY
+  - IRONY
+
+label_rubric: |
+  IRONY: The tweet conveys meaning through irony, sarcasm, or saying the opposite of
+  what is literally stated. The intended attitude or situation differs from the
+  surface wording.
+
+  NOT_IRONY: The tweet should be interpreted literally, or any humor/ambiguity does
+  not constitute irony under the SemEval 2018 Task 3 definition.
+
+primary_metric: irony_class_f1
+official_label_positive: "1"

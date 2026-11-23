@@ -1,0 +1,41 @@
+{
+  "prompt_hashes": {
+    "augmentor_v1.txt": "17274cfd3b2ba2aa85982e7bced7d5b21a37b53049bcf83608151bd7493e40ce",
+    "validator.txt": "255ff72bf32c3627906a1daf15cbec7e1f95024a51e2f7e68728d3dbf2822bec",
+    "juror_v1.txt": "ea039e0b699965ddada4ca14e780e919ecdef02f98ea724b90b671a944fd7429",
+    "chair_v1.txt": "f3a9b8e54ba3debafa106649ad0099fff3b98f361be020c28bb06d0508333285"
+  },
+  "da_base_edos_a": {
+    "macro_f1": 0.8493303571428572,
+    "accuracy": 0.85,
+    "error_auroc": 0.7761437908496732,
+    "error_auprc": 0.35768771151017525,
+    "aurc": 0.058528568693333165,
+    "brier": 0.11022239890201714,
+    "nll": 0.35870212599998913,
+    "ece": 0.4684758681687133,
+    "coverage_100_macro_f1": 0.8493303571428572,
+    "coverage_100_accuracy": 0.85,
+    "coverage_90_macro_f1": 0.8879280525769631,
+    "coverage_90_accuracy": 0.8888888888888888,
+    "coverage_80_macro_f1": 0.924722751204212,
+    "coverage_80_accuracy": 0.9270833333333334
+  },
+  "da_base_tweeteval_irony": {
+    "macro_f1": 0.7579130434782608,
+    "accuracy": 0.7583333333333333,
+    "irony_class_f1": 0.7478260869565218,
+    "error_auroc": 0.7139067828723001,
+    "error_auprc": 0.419147752620242,
+    "aurc": 0.12877157724984128,
+    "brier": 0.1568105892227542,
+    "nll": 0.48240923290099597,
+    "ece": 0.3778096565090767,
+    "coverage_100_macro_f1": 0.7579130434782608,
+    "coverage_100_accuracy": 0.7583333333333333,
+    "coverage_90_macro_f1": 0.7758561051539259,
+    "coverage_90_accuracy": 0.7777777777777778,
+    "coverage_80_macro_f1": 0.8196087100696363,
+    "coverage_80_accuracy": 0.8229166666666666
+  }
+}

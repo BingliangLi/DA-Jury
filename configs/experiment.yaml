@@ -1,0 +1,31 @@
+run_id: main_v1
+prompt_version: p3
+pilot_seed: 42
+bootstrap_seed: 12345
+chair_shuffle_seed: 20260822
+
+thresholds:
+  validator_mean: 0.80
+  validator_referent: 0.70
+  validator_polarity: 0.70
+  validator_no_new_facts: 0.70
+  epsilon: 0.1
+  chair_top_fraction: 0.20
+
+temperatures:
+  augment: 0.2
+  juror: 0.0
+  self_consistency: 0.7
+  chair: 0.0
+
+self_consistency:
+  n_samples: 3
+
+batch:
+  max_requests_per_batch: 1000
+  poll_interval_seconds: 30
+  max_requeues: 2
+
+pilot:
+  edos_dev_per_class: 60
+  irony_val_per_class: 60
