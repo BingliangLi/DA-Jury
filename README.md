@@ -1,6 +1,6 @@
-# DA-Jury: Semantic-Invariance-Weighted LLM Juries for Training-Free Social Media Classification
+# DA-Jury: Diversity-Augmented LLM Juries with Semantic Stability Probes for Social Media Classification
 
-**Working title for a 6-page conference paper.**  
+**Camera-ready paper for IEEE SSCI 2027.**  
 **DA-Jury** = *Diversity-Augmented Jury*.
 
 This repository contains the frozen experimental protocol, inference pipeline, and reported results for a **training-free** LLM jury that estimates *item-level* juror reliability from stability under validated semantic views, then escalates only uncertain cases to a stronger chair model.
@@ -88,19 +88,21 @@ Pilot freeze: 240 **dev/validation** items (60 per class × 2 datasets), seed 42
 
 ## Headline test results
 
-Primary metrics from `Experiment Results/02_metrics/main_table.csv`. Paired tests in `03_statistics/` are joined by `example_id`.
+Primary metrics from `Experiment Results/02_metrics/main_table.csv`, rounded to three decimals as in the camera-ready paper. F1 is macro-F1 on EDOS and irony-class F1 on TweetEval. Each Error AUROC and AURC entry is EDOS / irony. Paired tests in `03_statistics/` are joined by `example_id`.
 
-| Method | EDOS macro-F1 | Irony class F1 | Error AUROC | AURC ↓ |
+| Method | EDOS F1 | Irony F1 | Error AUROC | AURC ↓ |
 | --- | ---: | ---: | ---: | ---: |
-| Best single (Lite / Haiku) | 0.783 | 0.820 | 0.74 / 0.73 | 0.079 / 0.068 |
-| Self-consistency | 0.766 | 0.818 | 0.66 / 0.75 | 0.116 / 0.062 |
-| Hetero vote | 0.786 | 0.838 | 0.76 / 0.78 | 0.072 / 0.058 |
-| DA-Jury Base | 0.803 | 0.850 | **0.82 / 0.78** | 0.047 / 0.049 |
-| **Full DA-Jury** | **0.813** | **0.876** | 0.80 / 0.74 | **0.046 / 0.046** |
+| Lite (\(G\)) | 0.783 | 0.775 | 0.741 / 0.753 | 0.079 / 0.106 |
+| Luna (\(L\)) | 0.759 | 0.814 | 0.764 / **0.813** | 0.093 / 0.068 |
+| Haiku (\(H\)) | 0.768 | 0.820 | 0.642 / 0.731 | 0.122 / 0.068 |
+| Self-consistency | 0.766 | 0.818 | 0.659 / 0.748 | 0.116 / 0.062 |
+| Heterogeneous vote | 0.786 | 0.838 | 0.760 / 0.778 | 0.072 / 0.058 |
+| DA-Jury Base | 0.803 | 0.850 | **0.808** / 0.787 | 0.050 / 0.045 |
+| **Full DA-Jury** | **0.814** | **0.874** | 0.785 / 0.744 | **0.049** / **0.042** |
 
-Full vs Base (bootstrap): EDOS \(\Delta = +1.0\) pp, 95% CI \([+0.3,+1.7]\); Irony \(\Delta = +2.6\) pp, CI \([+1.4,+3.9]\). Chair rescues / regressions vs Base: EDOS 100 / 51; Irony 22 / 2.
+Relative to heterogeneous voting, Full DA-Jury gains \(+2.79\) points on EDOS (paired-bootstrap 95% CI \(+1.80,+3.79\)) and \(+3.63\) points on irony (\(+1.94,+5.43\)). Relative to Base, Full gains \(+1.05\) points on EDOS (95% CI \(+0.31,+1.77\)) and \(+2.45\) points on irony (\(+1.25,+3.76\)). The chair corrects 104 previously incorrect EDOS predictions and changes 52 correct predictions to errors; on irony the rescue/regression counts are 22/3.
 
-**Reading.** Full is the best classifier on both primaries. Base already beats singles, SC, and hetero; most of that lift is *views* (A1), not invariance *weights* (A2 ≈ Base). Composite \(U\) is a strong error ranker for Base; replacing the chair slice slightly weakens AUROC while improving F1 and AURC. Equal weights do not hurt F1. The validator accept rate is ~98–100% (too permissive relative to the predeclared audit rule).
+**Reading.** Full is the best classifier on both primary metrics and has the lowest AURC on both datasets. Base already beats the single models, self-consistency, and heterogeneous voting on both primary F1 scores. Most of that lift is from validated views: about \(1.7\) points on EDOS and \(1.2\) points on irony over the no-view ablation. Equal weighting is higher than stability weighting by \(0.07\) points on EDOS and \(0.08\) points on irony. The pre-adjudication score has error AUROC \(0.808\) / \(0.787\); after the chair replaces the top 20%, error AUROC falls to \(0.785\) / \(0.744\) while F1 and AURC improve. Literal-view acceptance is \(97.6\%\) on EDOS and \(97.7\%\) on irony, versus \(89.9\%\) and \(93.2\%\) for pragmatic glosses.
 
 Ledger cost (OpenRouter `usage.cost`): **~$61.47**, 70,970 unique requests (pilot + test + retries + SC). Chair is ~$0.96. Haiku dominates spend because B4 used Haiku ×3 on the full test set.
 
@@ -185,15 +187,15 @@ uv run pytest tests/test_core.py
 
 | Knob | Value |
 | --- | --- |
-| Validator accept | mean \(\ge 0.80\); referent / polarity / no-new-facts \(\ge 0.70\) |
+| Validator accept | mean \(\ge 0.90\); referent / polarity / no-new-facts \(\ge 0.70\) |
 | \(\varepsilon\) | 0.1 |
 | Chair fraction | 0.20 by \(U\), per dataset |
 | Temperatures | augment 0.2; juror/chair 0.0; SC 0.7 |
 | SC samples | 3 |
 | Seeds | pilot 42; bootstrap 12345; chair juror-shuffle 20260822 |
-| Prompt version | `p3` |
+| Prompt version | augmentor, juror, and chair `p3`; validator `p5` |
 
-Headline confirmatory tests (Holm-corrected McNemar in `03_statistics/`): Full vs hetero; Full vs self-consistency; Base vs hetero.
+Headline confirmatory tests (Holm-corrected McNemar in `03_statistics/`): Full vs hetero; Full vs self-consistency; Base vs hetero. On the test split, validator thresholds are loaded from `Experiment Results/08_provenance/validator_freeze.json`. `configs/experiment.yaml` still lists a mean of 0.80 as the pre-freeze default.
 
 ---
 
@@ -225,7 +227,7 @@ Dataset cards used at download time: [`natural-lang-processing/sexismreddit`](ht
 
 - Reported inference is **sync + cache**, not Batch, contrary to the original cost plan.
 - Self-consistency model: pilot average favored Luna; the reported B4 row is Haiku.
-- Validator accept rates on test: literal ~98%, pragmatic ~90% (Gemini auditor, pilot-frozen mean ≥ 0.90).
+- Validator accept rates on test: literal \(97.6\%\) on EDOS and \(97.7\%\) on irony; pragmatic \(89.9\%\) and \(93.2\%\) (Gemini auditor, pilot-frozen mean \(\ge 0.90\)).
 - A small number of original-only juror calls are missing; DA-Jury rows still cover the full 4,000 + 784 test items.
 - No temperature scaling; ECE is high—calibration is diagnostic only.
 - EDOS Task B/C breakdown is in `Experiment Results/06_diagnostics/edos_task_bc.json`.
